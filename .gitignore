@@ -1,0 +1,19 @@
+# Envrioment variables and secrets
+*.env
+!.env.example
+
+# AI files and folders
+.atl/
+AGENTS.md
+
+# Cache and temporary files
+*.cache
+*.tmp
+
+# Logs and build artifacts
+*.log
+dist/
+build/
+
+# Editor files
+.vscode/
